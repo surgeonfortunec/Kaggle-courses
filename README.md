@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kaggle Courses
 
 - [Python](#python)
@@ -416,3 +417,6 @@ Test your logic and programming skills with by building a better BlackJack playe
 
 2. [Airline Price Optimization Micro-Challenge](microchallenges/02-airline-price-optimization-micro-challenge.ipynb)  
 Can you set the best airfare prices in our Airline Sales simulator.
+=======
+# Kaggle-courses
+>>>>>>> 3cfb8d6d6b70020efc0afeca6eca6f53a7527e17
